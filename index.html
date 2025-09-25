@@ -1,0 +1,18 @@
+<!-- index.html: The client-side form submit with reqqust data -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Activity Suggestion</title>
+</head>
+<body>
+    <h1>Find an Activity</h1>
+
+    <!-- Form sends data to the server using POST -->
+    <form action="/get-activity" method="post">
+        <label for="type">Activity Type (e.g. education, social, music):</label>
+        <input type="text" id="type" name="type" required>
+        <button type="submit">Get Activity</button>
+    </form>
+</body>
+</html>
